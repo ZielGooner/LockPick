@@ -1,0 +1,31 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_lfsr_rand/xsim_script.tcl
+# xsim {tb_lfsr_rand} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS LFSR period 65535 (maximal)
+seed 0001 -> 0 45 4 81 173 19 119 148
+PASS seed 0 -> 1
+seed 052c -> 157 105 174 34 54 133 87 16
+seed 058d -> 142 102 8 15 105 164 133 8
+seed a217 -> 120 30 91 94 135 0 67 11
+bin 0 (0~17): 172
+bin 1 (18~35): 168
+bin 2 (36~53): 153
+bin 3 (54~71): 158
+bin 4 (72~89): 175
+bin 5 (90~107): 167
+bin 6 (108~125): 163
+bin 7 (126~143): 168
+bin 8 (144~161): 140
+bin 9 (162~180): 168
+TB_LFSR_RAND: ALL PASS
+$finish called at time : 798894 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lfsr_rand.v" Line 130
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:21 2026...

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# xsim v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Dec  7 19:18:33 2026
+# Process ID: 15384
+# Current directory: C:/Users/0727c/Desktop/something/Final/build/sim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_piezo_tone/xsim_script.tcl}
+# Log file: C:/Users/0727c/Desktop/something/Final/build/sim/xsim.log
+# Journal file: C:/Users/0727c/Desktop/something/Final/build/sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_piezo_tone/xsim_script.tcl
+# xsim {tb_piezo_tone} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+OK tone : half 477~477 us, 1048.2 Hz, last edge at 99.99 ms, edges 210, piezo now 0
+BAD tone : half 1908~1908 us, 262.1 Hz, last edge at 299.99 ms, edges 158, piezo now 0
+BAD + ok ignored : half 1908~1908 us, 262.1 Hz, last edge at 299.99 ms, edges 158, piezo now 0
+OK -> BAD : half 1908~1908 us, 262.1 Hz, last edge at 299.98 ms, edges 158, piezo now 0
+TB_PIEZO_TONE: ALL PASS
+$finish called at time : 1383017 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_piezo_tone.v" Line 113
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:38 2026...

@@ -1,0 +1,29 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_game_timer/xsim_script.tcl
+# xsim {tb_game_timer} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS after reset : 4:00 bar=80
+PASS run=0 holds : 4:00 bar=80
+PASS 999ms : 4:00 bar=80
+PASS 1000ms : 3:59 bar=80
+PASS 2999ms : 3:58 bar=80
+PASS 3000ms bar 79 : 3:57 bar=79
+PASS 10s : 3:50 bar=77
+PASS 60s : 3:00 bar=60
+PASS 135s : 1:45 bar=35
+PASS 239.999s : 0:01 bar=1
+PASS 240s zero : 0:00 bar=0
+PASS stays at zero : 0:00 bar=0
+PASS start reloads : 4:00 bar=80
+PASS paused keeps 3:59 : 3:59 bar=80
+TB_GAME_TIMER: ALL PASS
+$finish called at time : 254504 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_game_timer.v" Line 84
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:04 2026...

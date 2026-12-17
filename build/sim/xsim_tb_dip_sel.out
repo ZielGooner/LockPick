@@ -1,0 +1,17 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_dip_sel/xsim_script.tcl
+# xsim {tb_dip_sel} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS 256 combinations
+PASS debounce (5ms glitch ignored)
+TB_DIP_SEL: ALL PASS
+$finish called at time : 19384500 ns : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_dip_sel.v" Line 66
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:17:49 2026...

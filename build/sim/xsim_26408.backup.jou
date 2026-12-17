@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# xsim v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Dec  7 19:18:59 2026
+# Process ID: 26408
+# Current directory: C:/Users/0727c/Desktop/something/Final/build/sim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_rank_mem/xsim_script.tcl}
+# Log file: C:/Users/0727c/Desktop/something/Final/build/sim/xsim.log
+# Journal file: C:/Users/0727c/Desktop/something/Final/build/sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_rank_mem/xsim_script.tcl
+run -all

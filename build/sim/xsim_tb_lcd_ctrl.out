@@ -1,0 +1,49 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_lcd_ctrl/xsim_script.tcl
+# xsim {tb_lcd_ctrl} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS power-on wait : first E after 50001000000 (sim time)
+PASS S0 idle : [LOCKPICK GAME   ] [* START  # RANK ]
+PASS init commands 0x38 0x0C 0x06 0x01
+CGRAM check done (errors so far 0)
+PASS S1 rand : [LOCKPICK GAME   ] [rand setting... ]
+PASS S2 start : [Game Start!     ] [                ]
+PASS S3 3:00 hearts3 bar80 : [03:00        hhh] [5555555555555555]
+PASS S3 2:15 hearts2 bar63 : [02:15         hh] [5555555555553   ]
+PASS S3 1:09 hearts1 bar79 : [01:09          h] [5555555555555554]
+PASS S3 bar40 : [01:09          h] [55555555        ]
+PASS S3 bar1 : [00:02          h] [1               ]
+PASS S3 0:00 hearts0 bar0 : [00:00           ] [                ]
+PASS S3 DIP none : [02:59        hhh] [SELECT DIP 1-8  ]
+PASS S3 DIP multi : [02:59        hhh] [MULTI DIP ERROR ]
+PASS S3 already open : [02:59        hhh] [ALREADY OPEN    ]
+PASS S6 name pos0 : [ENTER NAME      ] [ >A  _  _   *:OK]
+PASS S6 name pos1 : [ENTER NAME      ] [  Z >C  _   *:OK]
+PASS S6 name pos2 : [ENTER NAME      ] [  Z  C >B   *:OK]
+PASS S6 name done : [ENTER NAME      ] [  Z  C  B   *:OK]
+PASS S4 bonus $0 : [03:12     BONUS!] [MONEY         $0]
+PASS S4 bonus $300 : [03:12     BONUS!] [MONEY       $300]
+PASS S4 bonus -$1200 : [03:12     BONUS!] [MONEY     -$1200]
+PASS S4 bonus $10500 : [03:12     BONUS!] [MONEY     $10500]
+PASS S4 bonus -$99900 : [00:07     BONUS!] [MONEY    -$99900]
+PASS S8 result rank1 : [ZCB         $500] [RANK 1          ]
+PASS S8 result rank5 : [ZCB        -$100] [RANK 5          ]
+PASS S8 result no rank : [ZCB           $0] [NO RANK         ]
+PASS S7 rank top 1-2 : [1.ABC      $1200] [2.ZZZ      -$100]
+PASS S7 rank 2-3 (empty) : [2.ZZZ      -$100] [3.---           ]
+PASS S7 rank 5 -> 1 wrap : [5.---           ] [1.ABC      $1200]
+PASS S7 rank empty : [3.---           ] [4.---           ]
+PASS S5 broken : [BLOWED UP!!!    ] [BROKEN          ]
+PASS S5 time over : [BLOWED UP!!!    ] [TIME OVER       ]
+PASS LCD timing (2063 writes, 60 frames)
+TB_LCD_CTRL: ALL PASS
+$finish called at time : 284070500 ns : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lcd_ctrl.v" Line 232
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:12 2026...

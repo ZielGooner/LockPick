@@ -1,0 +1,41 @@
+﻿Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -debug off tb_lockpick_top -s tb_lockpick_top 
+Multi-threading is on. Using 16 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.clk_div(TICK_CYC=10)
+Compiling module work.key_in
+Compiling module work.dip_sel
+Compiling module work.lfsr_rand
+Compiling module work.rand_mem
+Compiling module work.game_fsm
+Compiling module work.name_entry
+Compiling module work.game_timer
+Compiling module work.heart_cnt
+Compiling module work.angle_ctrl
+Compiling module work.servo_pwm_default
+Compiling module work.step_ctrl
+Compiling module work.match_dwell
+Compiling module work.bonus_roll
+Compiling module work.rank_mem
+Compiling module work.piezo_tone_default
+Compiling module work.led_out
+Compiling module work.seg7_scan
+Compiling module work.lcd_ctrl_default
+Compiling module work.lockpick_top(TICK_CYC=10)
+Compiling module work.lcd_model
+Compiling module work.tb_lockpick_top
+Built simulation snapshot tb_lockpick_top
+
+****** Webtalk v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/0727c/Desktop/something/Final/build/sim/xsim.dir/tb_lockpick_top/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Mon Dec  7 19:19:08 2026...

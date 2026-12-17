@@ -1,0 +1,1 @@
+-debug "off" "tb_bonus_roll" -s "tb_bonus_roll" 

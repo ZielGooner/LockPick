@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# xsim v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Dec  7 19:18:41 2026
+# Process ID: 24764
+# Current directory: C:/Users/0727c/Desktop/something/Final/build/sim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_step_ctrl/xsim_script.tcl}
+# Log file: C:/Users/0727c/Desktop/something/Final/build/sim/xsim.log
+# Journal file: C:/Users/0727c/Desktop/something/Final/build/sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_step_ctrl/xsim_script.tcl
+# xsim {tb_step_ctrl} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS reset: coils off, idle (pos=0)
+PASS idle: coils off (pos=0)
+PASS 2048/rev: d=0 -> 205 steps (36deg) (pos=0)
+PASS 2048/rev: d=4 -> 1024 steps (180deg) (pos=0)
+PASS 2048/rev: d=9 -> 2048 steps (360deg) (pos=0)
+PASS 1st unlock d=0 : right 20 steps (36deg) (pos=20)
+PASS coils off after move (pos=20)
+INFO 20 steps took 103 ms (incl. hold)
+PASS move time ~ steps x STEP_MS (pos=20)
+PASS 2nd unlock d=9 : left 200 steps (360deg) (pos=-180)
+PASS 3rd unlock d=4 : right 100 steps (180deg) (pos=-80)
+PASS queued: left 60 first (reached -60) (pos=-20)
+PASS queued: then right 120 (pos=-20)
+PASS new game: 1st unlock right again (d=1 -> 40) (pos=20)
+PASS reset during move: stops, coils off (pos=-30)
+PASS had moved ~50 steps left before reset (pos=-30)
+PASS after reset: next unlock right 20 (pos=-10)
+PASS always one-hot, only neighbour phases (pos=-10)
+PASS step interval = STEP_MS (pos=-10)
+INFO total steps 610
+TB_STEP_CTRL: ALL PASS
+$finish called at time : 3207 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_step_ctrl.v" Line 184
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:45 2026...

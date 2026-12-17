@@ -1,0 +1,36 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_bonus_roll/xsim_script.tcl
+# xsim {tb_bonus_roll} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS inactive: LED off
+PASS active: color right away
+INFO 300 picks: red 88, yellow 110, green 102, off 0 (changes 194)
+PASS color changes only at 0.1s steps
+PASS color keeps changing
+PASS never off while active
+PASS each color 25..42%
+PASS stop: score by color
+PASS stop: gain/loss pulse
+PASS result color held 0.5s
+PASS stop ignored while holding
+INFO after 400 stops : score -3 (x100 dollars)
+PASS 400 random stops match reference (n and BCD)
+PASS clear -> 0
+PASS red x3 -> -300
+PASS green x5 -> +200 (crosses zero)
+PASS yellow -> no change
+PASS max +999 (99900 dollars)
+PASS min -999
+PASS inactive again: LED off
+PASS clear (new game) -> 0
+TB_BONUS_ROLL: ALL PASS
+$finish called at time : 1805286 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_bonus_roll.v" Line 170
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:54 2026...

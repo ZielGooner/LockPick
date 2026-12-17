@@ -1,0 +1,19 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_servo_pwm/xsim_script.tcl
+# xsim {tb_servo_pwm} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS angle=0 width=700.0us
+PASS angle=90 width=1500.0us
+PASS angle=180 width=2300.0us
+PASS angle=45 width=1100.0us
+TB_SERVO_PWM: ALL PASS
+$finish called at time : 220005500 ns : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_servo_pwm.v" Line 53
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:17:37 2026...

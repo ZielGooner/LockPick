@@ -1,0 +1,1 @@
+-debug "off" "tb_lcd_ctrl" -s "tb_lcd_ctrl" 

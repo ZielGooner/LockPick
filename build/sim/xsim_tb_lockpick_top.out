@@ -1,0 +1,114 @@
+﻿
+****** xsim v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_lockpick_top/xsim_script.tcl
+# xsim {tb_lockpick_top} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS reset -> S0, 90deg, LED off
+PASS LCD S0 : [LOCKPICK GAME   ] [* START  # RANK ]
+PASS keys ignored in S0
+PASS * -> S6 name entry
+PASS LCD S6 name start : [ENTER NAME      ] [ >A  _  _   *:OK]
+PASS LCD name 1 -> Z (wrap) : [ >Z  _  _   *:OK]
+PASS LCD name 2nd = C : [  Z >C  _   *:OK]
+PASS LCD name 3rd = B : [  Z  C >B   *:OK]
+PASS name keys do not move servo
+PASS * -> S1 rand
+PASS LCD S1 : [LOCKPICK GAME   ] [rand setting... ]
+PASS 8 targets generated
+INFO game1 targets: 95 33 156 124 129 147 10 38
+INFO S1 lasted 3000 ms
+PASS S1 shown 3s
+PASS LCD S2 : [Game Start!     ] [                ]
+INFO S2 lasted 3000 ms
+PASS S2 shown 3s
+PASS S3 start: 90deg, 3 hearts
+PASS LCD S3 04:00 : [04:00        hhh] [SELECT DIP 1-8  ]
+PASS key2 works in S3
+PASS LCD multi DIP : [MULTI DIP ERROR ]
+PASS multi DIP * ignored
+PASS no DIP * ignored
+PASS wrong * -> hearts 2, cell stays closed
+PASS warning tone playing
+PASS LCD 2 hearts : [03:59         hh]
+PASS no ok tone before 0.5s
+PASS ok tone 0.5s after arrival
+PASS ok tone only once per arrival
+PASS left right after arrival: no tone yet
+PASS tone 0.5s after arrival even after leaving
+PASS unlock cell 1 -> LED1, 90deg
+PASS 7-seg S0 = 5 (target 95)
+PASS LCD already open : [ALREADY OPEN    ]
+PASS already open: * ignored, no tone
+PASS unlock cell 2 (target 33)
+PASS unlock cell 3 (target 156)
+PASS unlock cell 4 (target 124)
+PASS unlock cell 5 (target 129)
+PASS unlock cell 6 (target 147)
+PASS unlock cell 7 (target 10)
+PASS unlock cell 8 (target 38)
+PASS all 8 unlocked -> S4 bonus
+PASS LCD S4 bonus $0 : [MONEY         $0]
+PASS LCD S4 bonus title
+PASS full color LED on (all 4 same color)
+INFO 7-seg checked for all 8 digits (errors so far 0)
+INFO step motor position -40 steps (expected -40)
+PASS step motor: 8 moves, alternating R/L
+PASS step motor coils off when idle
+INFO bonus : 8 presses, score 0 x100 dollars
+PASS bonus score = colors at * presses
+PASS LED shows red/yellow/green as R / R+G / G
+PASS LCD bonus money : [MONEY         $0]
+INFO play+bonus lasted 240000 ms
+PASS bonus ends at 0:00 (240s after start)
+PASS full color LED off after bonus
+PASS game 1 saved to ranking
+PASS LCD S8 result : [ZCB           $0] [RANK 1          ]
+PASS S8 * -> S0, LED off
+PASS LCD back to S0 : [LOCKPICK GAME   ] [* START  # RANK ]
+INFO game2 targets: 51 4 7 180 91 66 132 12 (same as game1: 0)
+PASS new targets each game
+PASS game2 starts: 3 hearts
+PASS wrong 1 -> 2 hearts
+PASS wrong 2 -> 1 heart
+PASS LCD 1 heart : [04:00          h]
+PASS wrong 3 -> S5
+PASS LCD S5 broken : [BLOWED UP!!!    ] [BROKEN          ]
+PASS failed game not ranked
+PASS S5 keys ignored
+PASS S5 * -> S0
+PASS LCD full time bar : [5555555555555555]
+INFO S3 lasted 240000 ms
+PASS time over after 240s
+PASS fail reason = time
+PASS LCD S5 time over : [BLOWED UP!!!    ] [TIME OVER       ]
+PASS time-over game not ranked
+PASS # -> S7 ranking (game reset)
+PASS ranking kept after #
+PASS LCD ranking 1-2 : [1.ZCB         $0] [2.---           ]
+PASS LCD ranking scroll 2-3 : [2.---           ] [3.---           ]
+INFO ranking scroll step 1000 ms
+PASS ranking scrolls every 1s
+PASS LCD ranking 5 -> 1 wrap : [5.---           ] [1.ZCB         $0]
+PASS LCD ranking back to top : [1.ZCB         $0] [2.---           ]
+PASS ranking * -> S0
+PASS LCD back to S0 from ranking : [LOCKPICK GAME   ] [* START  # RANK ]
+PASS # during play -> ranking, record kept
+PASS 0 on ranking -> S0, record kept
+PASS LCD after 0 reset : [LOCKPICK GAME   ] [* START  # RANK ]
+PASS game in progress (hearts 2)
+PASS 0 during play -> S0 (game reset, record kept)
+PASS LCD after 0 during play : [LOCKPICK GAME   ] [* START  # RANK ]
+PASS 0 + # together -> S0 (0 wins)
+PASS step motor: no move in games 2/3, stays put
+PASS LCD timing (no violations)
+TB_LOCKPICK_TOP: ALL PASS
+$finish called at time : 5337270500 ns : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lockpick_top.v" Line 560
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:12 . Memory (MB): peak = 931.906 ; gain = 0.047
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:19:24 2026...

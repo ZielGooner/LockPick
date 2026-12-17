@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_piezo_tone/xsimk.exe -runall -simmode gui -wdb tb_piezo_tone.wdb -simrunnum 0 -socket 52714
+Design successfully loaded
+Design Loading Memory Usage: 7912 KB (Peak: 7912 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 8468 KB (Peak: 8468 KB)
+Simulation CPU Usage: 468 ms

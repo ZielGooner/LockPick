@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Dec  7 19:18:57 2026
+# Process ID: 27660
+# Current directory: C:/Users/0727c/Desktop/something/Final/build/sim
+# Command line: wbtcv.exe -mode batch -source C:/Users/0727c/Desktop/something/Final/build/sim/xsim.dir/tb_rank_mem/webtalk/xsim_webtalk.tcl -notrace
+# Log file: C:/Users/0727c/Desktop/something/Final/build/sim/webtalk.log
+# Journal file: C:/Users/0727c/Desktop/something/Final/build/sim\webtalk.jou
+#-----------------------------------------------------------
+source C:/Users/0727c/Desktop/something/Final/build/sim/xsim.dir/tb_rank_mem/webtalk/xsim_webtalk.tcl -notrace

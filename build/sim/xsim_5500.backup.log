@@ -1,0 +1,35 @@
+#-----------------------------------------------------------
+# xsim v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Mon Dec  7 19:18:26 2026
+# Process ID: 5500
+# Current directory: C:/Users/0727c/Desktop/something/Final/build/sim
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_match_dwell/xsim_script.tcl}
+# Log file: C:/Users/0727c/Desktop/something/Final/build/sim/xsim.log
+# Journal file: C:/Users/0727c/Desktop/something/Final/build/sim\xsim.jou
+#-----------------------------------------------------------
+source xsim.dir/tb_match_dwell/xsim_script.tcl
+# xsim {tb_match_dwell} -autoloadwcfg -runall
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+run -all
+PASS 499ms no tone : pulses=0
+PASS 500ms one tone : pulses=1
+PASS stay: delay : 502 ms after arrival
+PASS stay 3s no repeat : pulses=1
+PASS left after 50ms: not yet : pulses=1
+PASS left after 50ms: tone anyway : pulses=2
+PASS left: delay : 502 ms after arrival
+PASS pass-through x3 within 0.5s: one tone : pulses=3
+PASS pass-through: delay : 502 ms after arrival
+PASS arrive again after tone : pulses=4
+PASS again: delay : 502 ms after arrival
+PASS sel change = new arrival : pulses=5
+PASS en dropped while pending: tone anyway : pulses=6
+PASS en dropped: delay : 502 ms after arrival
+PASS en=0 arrival: no tone : pulses=6
+TB_MATCH_DWELL: ALL PASS
+$finish called at time : 9025 us : File "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_match_dwell.v" Line 106
+exit
+INFO: [Common 17-206] Exiting xsim at Mon Dec  7 19:18:30 2026...

@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_match_dwell/xsimk.exe -runall -simmode gui -wdb tb_match_dwell.wdb -simrunnum 0 -socket 52701
+Design successfully loaded
+Design Loading Memory Usage: 7904 KB (Peak: 7904 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 8412 KB (Peak: 8412 KB)
+Simulation CPU Usage: 62 ms

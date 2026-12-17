@@ -1,0 +1,66 @@
+﻿INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/angle_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module angle_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/bonus_roll.v" into library work
+INFO: [VRFC 10-311] analyzing module bonus_roll
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/clk_div.v" into library work
+INFO: [VRFC 10-311] analyzing module clk_div
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/dip_sel.v" into library work
+INFO: [VRFC 10-311] analyzing module dip_sel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/game_fsm.v" into library work
+INFO: [VRFC 10-311] analyzing module game_fsm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/game_timer.v" into library work
+INFO: [VRFC 10-311] analyzing module game_timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/heart_cnt.v" into library work
+INFO: [VRFC 10-311] analyzing module heart_cnt
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/key_in.v" into library work
+INFO: [VRFC 10-311] analyzing module key_in
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/lcd_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module lcd_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/led_out.v" into library work
+INFO: [VRFC 10-311] analyzing module led_out
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/lfsr_rand.v" into library work
+INFO: [VRFC 10-311] analyzing module lfsr_rand
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/lockpick_top.v" into library work
+INFO: [VRFC 10-311] analyzing module lockpick_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/match_dwell.v" into library work
+INFO: [VRFC 10-311] analyzing module match_dwell
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/name_entry.v" into library work
+INFO: [VRFC 10-311] analyzing module name_entry
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/piezo_tone.v" into library work
+INFO: [VRFC 10-311] analyzing module piezo_tone
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/rand_mem.v" into library work
+INFO: [VRFC 10-311] analyzing module rand_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/rank_mem.v" into library work
+INFO: [VRFC 10-311] analyzing module rank_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/seg7_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module seg7_scan
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/servo_pwm.v" into library work
+INFO: [VRFC 10-311] analyzing module servo_pwm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sources_1/new/step_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module step_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/lcd_model.v" into library work
+INFO: [VRFC 10-311] analyzing module lcd_model
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_bonus_roll.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_bonus_roll
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_dip_sel.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_dip_sel
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_game_timer.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_game_timer
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lcd_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_lcd_ctrl
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lfsr_rand.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_lfsr_rand
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_lockpick_top.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_lockpick_top
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_match_dwell.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_match_dwell
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_piezo_tone.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_piezo_tone
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_rank_mem.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_rank_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_seg7_scan.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_seg7_scan
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_servo_pwm.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_servo_pwm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/0727c/Desktop/something/Final/Final.srcs/sim_1/new/tb_step_ctrl.v" into library work
+INFO: [VRFC 10-311] analyzing module tb_step_ctrl
